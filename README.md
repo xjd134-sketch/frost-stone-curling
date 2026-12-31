@@ -37,3 +37,11 @@ Open `game/index.html` in any desktop browser (or serve the folder).
 - `vendor/` — put the official `makefun-game.ts` toolkit file here
   (see `vendor/README.md`)
 - `LICENSE` — MIT
+
+## make.fun
+
+Entry for [Make the best curling game](https://make.fun/bounty/best-curling-game-20261228-2125) on make.fun.
+
+![make.fun](https://make.fun/badge/best-curling-game-20261228-2125.svg)
+![rank](https://make.fun/badge/best-curling-game-20261228-2125/xjd134-sketch/frost-stone-curling/rank.svg)
+![reward](https://make.fun/badge/best-curling-game-20261228-2125/xjd134-sketch/frost-stone-curling/reward.svg)
